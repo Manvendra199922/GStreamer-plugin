@@ -43,8 +43,8 @@ The project consists of two major parts:
 ---
 
 ## Project Structure  
-
-gst-template/
+```
+drawshape/
 │── gst-app/
 │ ├── meson.build
 │ └── src/
@@ -56,7 +56,7 @@ gst-template/
 │   └── gstdrawshape.h # Plugin header
 │── meson.build # Top-level build file
 │── README.md
-
+```
 ---
 
 ## Table of Contents
